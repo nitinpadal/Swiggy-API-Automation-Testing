@@ -1,0 +1,143 @@
+{
+  "restaurants": [
+    {
+      "name": "Japanis Restaurant",
+      "location": "Jalhandar",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Japanis",
+      "id": "1"
+    },
+    {
+      "name": "Japanis Restaurant",
+      "location": "Jalhandar",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Japanis",
+      "id": "2"
+    },
+    {
+      "id": "5e48",
+      "name": "PQR Restaurant",
+      "location": "Jalhandar",
+      "rating": 4.5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "718c",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "9145",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "3a17",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "aa22",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "fa30",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "a4d3",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    },
+    {
+      "id": "9280",
+      "name": "5 Star Restaurant",
+      "location": "Phagwara",
+      "rating": 5,
+      "isOpen": true,
+      "cuisineType": "Indian"
+    }
+  ],
+  "menu": [
+    {
+      "id": "1",
+      "restaurantId": 1,
+      "dishName": "Biryani",
+      "price": 160,
+      "isAvailable": true,
+      "category": "non-veg"
+    },
+    {
+      "id": "2",
+      "restaurantId": 2,
+      "dishName": "Roti",
+      "price": 20,
+      "isAvailable": true,
+      "category": "veg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 1001,
+      "restaurantId": 1,
+      "items": [
+        1,
+        2
+      ],
+      "totalAmount": 180,
+      "orderStatus": "placed",
+      "orderedOn": "2025-04-13"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Nitin Padal",
+      "email": "nitin@example.com",
+      "phoneNumber": "9876543210",
+      "deliveryAddress": "Siddhay appartment, low gate",
+      "registeredOn": "2025-04-10"
+    },
+    {
+      "id": "2",
+      "name": "Neha",
+      "email": "neha@example.com",
+      "phoneNumber": "9876543550",
+      "deliveryAddress": "Siddhay appartment, low gate",
+      "registeredOn": "2025-04-12"
+    }
+  ],
+  "delivery": [
+    {
+      "id": "1",
+      "orderId": 1,
+      "agentName": "Karan Singh",
+      "estimatedDeliveryTime": "2025-04-13T14:00:00",
+      "statusUpdateTime": "2025-04-13T1:35:00"
+    }
+  ]
+}
